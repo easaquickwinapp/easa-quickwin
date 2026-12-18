@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "date": "2026-12-18",
+  "notes": {
+    "en": "Version 2.0: 7 languages, currency by country, data file transfer, review before PDF.",
+    "fr": "Version 2.0 : 7 langues, devise selon le pays, transfert de fichier de données, avis avant le PDF.",
+    "ar": "الإصدار 2.0: سبع لغات، العملة حسب البلد، نقل ملف البيانات، التقييم قبل PDF."
+  },
+  "apk": "",
+  "windows": "",
+  "page": "https://easaquickwinapp.github.io/easa-quickwin/",
+  "values": {
+    "version": "1.0",
+    "date": "2026-12-18",
+    "url": "https://easaquickwinapp.github.io/easa-quickwin/values.json"
+  }
+}
