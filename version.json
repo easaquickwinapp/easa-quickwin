@@ -6,8 +6,8 @@
     "fr": "Version 2.0 : 7 langues, devise selon le pays, transfert de fichier de données, avis avant le PDF.",
     "ar": "الإصدار 2.0: سبع لغات، العملة حسب البلد، نقل ملف البيانات، التقييم قبل PDF."
   },
-  "apk": "",
-  "windows": "",
+  "apk": "https://easaquickwinapp.github.io/easa-quickwin/downloads/EASA-QuickWin.apk",
+  "windows": "https://github.com/easaquickwinapp/easa-quickwin/releases/latest",
   "page": "https://easaquickwinapp.github.io/easa-quickwin/",
   "values": {
     "version": "1.0",

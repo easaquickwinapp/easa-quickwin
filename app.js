@@ -556,7 +556,7 @@ function showUpd() {
   b.hidden = false;
 }
 async function doUpd() {
-  if (native() || window.electronAPI) { const u = (window.electronAPI ? updInfo?.windows : updInfo?.apk) || updInfo?.page; if (u) { if (window.electronAPI?.openExternal) window.electronAPI.openExternal(u); else window.open(u, '_blank'); } return; }
+  if (native() || window.electronAPI) { const u = (window.electronAPI ? updInfo?.windows : updInfo?.apk) || updInfo?.page; if (u) { if (window.electronAPI?.openExternal) window.electronAPI.openExternal(u); else location.href = u; /* Capacitor hands outside links to the phone's browser */ } return; }
   try { const regs = await navigator.serviceWorker?.getRegistrations?.() || []; for (const r of regs) await r.unregister(); for (const k of await caches.keys()) await caches.delete(k); } catch {}
   location.reload();
 }
