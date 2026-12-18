@@ -556,7 +556,8 @@ function showUpd() {
   b.hidden = false;
 }
 async function doUpd() {
-  if (native() || window.electronAPI) { const u = (window.electronAPI ? updInfo?.windows : updInfo?.apk) || updInfo?.page; if (u) { if (window.electronAPI?.openExternal) window.electronAPI.openExternal(u); else location.href = u; /* Capacitor hands outside links to the phone's browser */ } return; }
+  const local = location.protocol === 'file:'; // Windows installer (Edge app window) or the single-file version
+  if (native() || window.electronAPI || local) { const u = (native() ? updInfo?.apk : updInfo?.windows) || updInfo?.page; if (u) { if (window.electronAPI?.openExternal) window.electronAPI.openExternal(u); else if (local) window.open(u, '_blank'); else location.href = u; /* Capacitor hands outside links to the phone's browser */ } return; }
   try { const regs = await navigator.serviceWorker?.getRegistrations?.() || []; for (const r of regs) await r.unregister(); for (const k of await caches.keys()) await caches.delete(k); } catch {}
   location.reload();
 }

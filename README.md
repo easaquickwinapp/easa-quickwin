@@ -10,5 +10,5 @@ Walk data never leaves the user's device. Feedback: quickwinappeasa@gmail.com
 
 ## Downloads
 - Android: https://easaquickwinapp.github.io/easa-quickwin/downloads/EASA-QuickWin.apk (install over the old version; saved walks stay)
-- Windows: see [Releases](https://github.com/easaquickwinapp/easa-quickwin/releases/latest)
+- Windows: https://easaquickwinapp.github.io/easa-quickwin/downloads/EASA%20Quick-Win%20Windows%20Installer%20v2.0.exe (small installer, opens the app in a Microsoft Edge app window)
 - iPhone / Mac: open the web app link in Safari and use Share > Add to Home Screen
