@@ -1,5 +1,6 @@
 // Nederlands
 I18N.nl = {s: {
+'rep.examplePic': 'Voorbeeldafbeelding',
 'brand.app': 'Quick-Win-checklist', 'brand.report': 'Quick-Win-rapport energiebesparing',
 'brand.footer': 'EASA-leden: documentatie over conservering en de EASA AR100-richtlijnen voor onderhoud en reparatie van motoren zijn verkrijgbaar via EASA.',
 'disclaimer': 'Besparingen op energie, kosten en CO₂ zijn mogelijke, indicatieve schattingen op basis van een korte visuele rondgang en bewust voorzichtig gehouden. Een gedetailleerd onderzoek met metingen zou ze verfijnen.',

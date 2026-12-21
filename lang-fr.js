@@ -1,5 +1,6 @@
 // Français
 I18N.fr = {s: {
+'rep.examplePic': 'Image d’exemple',
 'brand.app': 'Checklist Quick-Win', 'brand.report': 'Rapport Quick-Win d’économies d’énergie',
 'brand.footer': 'Membres EASA : la documentation sur la conservation et les bonnes pratiques EASA AR100 pour l’entretien et la réparation des moteurs sont disponibles auprès de l’EASA.',
 'disclaimer': 'Les économies d’énergie, de coûts et de CO₂ sont des estimations potentielles et indicatives, issues d’une courte inspection visuelle et volontairement prudentes. Une étude détaillée avec mesures permettrait de les affiner.',

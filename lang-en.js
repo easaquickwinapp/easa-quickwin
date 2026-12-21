@@ -1,5 +1,6 @@
 // English (base language). Finding texts come from data.js.
 I18N.en = {s: {
+'rep.examplePic': 'Example picture',
 'brand.app': 'Quick-Win Checklist', 'brand.report': 'Energy Savings Quick-Win Report',
 'brand.footer': 'EASA members: preservation documentation and EASA AR100 best practice for motor maintenance and repair are available through EASA.',
 'disclaimer': 'Savings, cost and CO₂ figures are potential, indicative estimates based on a short visual walk-around, kept on the conservative side. A detailed survey with measurements would refine them.',

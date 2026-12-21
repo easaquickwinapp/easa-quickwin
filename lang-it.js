@@ -1,5 +1,6 @@
 // Italiano
 I18N.it = {s: {
+'rep.examplePic': 'Immagine di esempio',
 'brand.app': 'Checklist Quick-Win', 'brand.report': 'Rapporto Quick-Win sul risparmio energetico',
 'brand.footer': 'Soci EASA: la documentazione sulla conservazione e le buone pratiche EASA AR100 per la manutenzione e la riparazione dei motori sono disponibili tramite EASA.',
 'disclaimer': 'I risparmi di energia, costi e CO₂ sono stime potenziali e indicative, basate su un breve giro di ispezione visiva e volutamente prudenti. Un’indagine dettagliata con misure permetterebbe di affinarle.',

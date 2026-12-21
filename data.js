@@ -145,7 +145,7 @@ var WORLD_CO2 = 458, ALT = {start: 1000, per100: 0.01, max: 1.3};
 const DISCLAIMER = 'Savings, cost and CO₂ figures are potential, indicative estimates based on a short visual walk-around, kept on the conservative side. A detailed survey with measurements would refine them.';
 
 // ===== App version, update check, exchange-rate sources =====
-const APP_VERSION = '2.0.0';
+const APP_VERSION = '2.1.0';
 const UPDATE_URL = 'https://easaquickwinapp.github.io/easa-quickwin/version.json';
 const RATES_URLS = ['https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/eur.json', 'https://latest.currency-api.pages.dev/v1/currencies/eur.json'];
 
