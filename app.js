@@ -233,6 +233,13 @@ async function importFile(file) {
 }
 
 // ---------- UI pieces ----------
+// pictograms: the picture of each chosen defect type, or the finding cover when no type is chosen
+function picsFor(f, types) { const P = typeof PICS !== 'undefined' && PICS[f.id]; if (!P) return []; const l = (types || []).filter(x => P.t[x]).map(x => [P.t[x], ftype(f, x)]); return l.length ? l : P.c ? [[P.c, ft(f, 'name')]] : []; }
+const fpics = (f, types) => { const l = picsFor(f, types); return l.length ? `<div class="fpics">${l.map(([u, c]) => `<figure><img src="${u}" alt=""><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div>` : ''; };
+function rpics(parts) {
+  const figs = parts.flatMap(p => picsFor(p.f, p.r.types).map(([u, c]) => `<figure><img class="pic" src="${u}" alt=""><figcaption>${t('rep.examplePic')}: ${esc(c)}</figcaption></figure>`));
+  return figs.length ? `<div class="rphotos">${figs.join('')}</div>` : '';
+}
 const exNote = ex => !ex || ex === 'safe' ? '' : `<p class="warn">${t(ex === 'z0' ? 'ex.z0note' : 'ex.note')}</p>`;
 const chips = (key, list, cur, scope = 'a', group = key) => `<div class="chips" role="group">${list.map(o => `<button type="button" class="chip ${o[0] === cur ? 'on' : ''}" data-act="set" data-scope="${scope}" data-k="${key}" data-v="${o[0]}">${esc(group ? sl(group, o[0]) : o[1])}</button>`).join('')}</div>`;
 const field = (label, key, val, scope = 'a', type = 'text', extra = '') => `<label class="fld"><span>${label}</span><input id="${scope}-${key.replace('.', '-')}" type="${type}" value="${esc(val)}" data-k="${key}" data-scope="${scope}" ${extra}></label>`;
@@ -377,6 +384,7 @@ function vFinding(m, f, c) {
     ${on ? `<div class="fbody">
       <div class="chips">${f.types.map(x => `<button type="button" class="chip ${r.types?.includes(x) ? 'on' : ''}" data-act="type" data-f="${f.id}" data-v="${esc(x)}">${esc(ftype(f, x))}</button>`).join('')}</div>
       ${ctl}
+      ${fpics(f, r.types)}
       <p class="tip"><b>${t('f.onSite')}</b> ${esc(ft(f, 'site'))}</p>
       ${m.vfd && f.vfd ? `<p class="tip vfd"><b>${t('f.vfd')}</b> ${esc(ft(f, 'vfd'))}</p>` : ''}
       ${f.exd && (m.ex || 'safe') !== 'safe' ? `<p class="warn">${t('f.exd')}</p>` : ''}
@@ -505,7 +513,7 @@ function reportHtml() {
       ${c.parts.map(p => `<tr><td>${esc(ft(p.f, 'name'))}</td><td>${p.f.kind === 'ie' ? 'IE' + esc(m.ie) + ' → IE' + esc(m.target) : p.f.kind === 'level' ? t('lvl.' + ['low', 'typical', 'high'][p.r.level ?? 1]) : (p.s || '–')}</td><td>${esc((p.r.types || []).map(x => ftype(p.f, x)).join(', ') || '–')}</td><td><bdi>${esc(p.r.note || '')}</bdi></td><td>${esc(ft(p.f, 'action'))}</td></tr>`).join('')}
       </tbody></table>
       ${c.parts.some(p => p.r.photos?.length) ? `<div class="rphotos">${c.parts.flatMap(p => (p.r.photos || []).map(ph => `<figure><img src="${ph}" alt=""><figcaption>${esc(ft(p.f, 'name'))}</figcaption></figure>`)).join('')}</div>` : ''}
-      ${A.sample && typeof ILLU !== 'undefined' && c.parts.some(p => ILLU[p.f.id]) ? `<div class="rphotos">${c.parts.filter(p => ILLU[p.f.id]).map(p => `<figure>${illuImg(p.f.id, '')}<figcaption>${t('rep.exampleIllu')}: ${esc(ft(p.f, 'name').toLocaleLowerCase(loc()))}</figcaption></figure>`).join('')}</div>` : ''}
+      ${rpics(c.parts)}
       ${m.notes ? `<p><b>${t('rep.notes')}</b> <bdi>${esc(m.notes)}</bdi></p>` : ''}</div>`).join('') || `<p class="muted">${t('rep.noMachines')}</p>`}
     ${A.notes ? `<p><b>${t('rep.genNotes')}</b> <bdi>${esc(A.notes)}</bdi></p>` : ''}
     <p class="small">${t('rep.asEntered')}</p>

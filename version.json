@@ -1,13 +1,13 @@
 {
-  "version": "2.0.0",
-  "date": "2026-12-18",
+  "version": "2.1.0",
+  "date": "2026-12-21",
   "notes": {
-    "en": "Version 2.0: 7 languages, currency by country, data file transfer, review before PDF.",
-    "fr": "Version 2.0 : 7 langues, devise selon le pays, transfert de fichier de données, avis avant le PDF.",
-    "ar": "الإصدار 2.0: سبع لغات، العملة حسب البلد، نقل ملف البيانات، التقييم قبل PDF."
+    "en": "Version 2.1: example pictures for every defect type in the app and in the report.",
+    "fr": "Version 2.1 : images d’exemple pour chaque type de défaut, dans l’application et dans le rapport.",
+    "ar": "الإصدار 2.1: صور توضيحية لكل نوع من العيوب في التطبيق وفي التقرير."
   },
   "apk": "https://easaquickwinapp.github.io/easa-quickwin/downloads/EASA-QuickWin.apk",
-  "windows": "https://easaquickwinapp.github.io/easa-quickwin/downloads/EASA%20Quick-Win%20Windows%20Installer%20v2.0.exe",
+  "windows": "https://easaquickwinapp.github.io/easa-quickwin/downloads/EASA%20Quick-Win%20Windows%20Installer%20v2.1.exe",
   "page": "https://easaquickwinapp.github.io/easa-quickwin/",
   "values": {
     "version": "1.0",

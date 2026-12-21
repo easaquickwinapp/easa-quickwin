@@ -1,5 +1,6 @@
 // Deutsch
 I18N.de = {s: {
+'rep.examplePic': 'Beispielbild',
 'brand.app': 'Quick-Win-Checkliste', 'brand.report': 'Quick-Win-Bericht Energieeinsparung',
 'brand.footer': 'EASA-Mitglieder: Unterlagen zur Konservierung und die EASA-AR100-Empfehlungen für Wartung und Reparatur von Motoren sind über die EASA erhältlich.',
 'disclaimer': 'Energie-, Kosten- und CO₂-Einsparungen sind potenzielle, unverbindliche Schätzungen aus einem kurzen Sichtrundgang und bewusst vorsichtig angesetzt. Eine detaillierte Untersuchung mit Messungen würde sie präzisieren.',
